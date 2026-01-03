@@ -728,7 +728,6 @@
         (ok true)
     )
 )
-
 ;; Create playlist
 (define-public (create-playlist
     (name (string-ascii 100))
