@@ -578,7 +578,6 @@
         (ok true)
     )
 )
-
 ;; Distribute earnings to track collaborators
 (define-private (distribute-track-earnings (track-id uint) (amount uint))
     (let
