@@ -71,7 +71,6 @@
         is-active: bool
     }
 )
-
 ;; Track Rights & Licenses
 (define-map track-licenses
     { track-id: uint, license-type: uint }
