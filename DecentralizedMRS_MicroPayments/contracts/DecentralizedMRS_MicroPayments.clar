@@ -121,7 +121,6 @@
     { playlist-id: uint, position: uint }
     { track-id: uint }
 )
-
 ;; Streaming Records
 (define-map streams
     { stream-id: uint }
