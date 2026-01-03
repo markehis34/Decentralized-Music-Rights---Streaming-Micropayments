@@ -638,7 +638,6 @@
         (ok true)
     )
 )
-
 ;; Withdraw artist earnings
 (define-public (withdraw-earnings (amount uint))
     (let
