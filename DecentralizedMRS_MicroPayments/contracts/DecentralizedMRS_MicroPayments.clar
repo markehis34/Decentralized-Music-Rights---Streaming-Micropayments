@@ -874,7 +874,6 @@
         )
     )
 )
-
 ;; Update artist profile
 (define-public (update-artist-profile
     (name (string-ascii 100))
