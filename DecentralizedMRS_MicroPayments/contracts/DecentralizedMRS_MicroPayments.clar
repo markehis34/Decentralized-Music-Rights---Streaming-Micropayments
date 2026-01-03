@@ -522,7 +522,6 @@
         (ok new-stream-id)
     )
 )
-
 ;; Download track
 (define-public (download-track (track-id uint) (license-type uint))
     (let
