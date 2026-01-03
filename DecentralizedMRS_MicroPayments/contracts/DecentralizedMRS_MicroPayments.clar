@@ -412,7 +412,6 @@
         (ok new-track-id)
     )
 )
-
 ;; Add collaborator to track
 (define-public (add-collaborator
     (track-id uint)
