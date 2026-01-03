@@ -218,7 +218,6 @@
         is-favorited: bool
     }
 )
-
 ;; Follower System
 (define-map user-follows
     { follower: principal, following: principal }
