@@ -976,7 +976,6 @@
         (ok true)
     )
 )
-
 ;; Subscribe to platform (premium features)
 (define-public (subscribe (tier uint) (duration uint))
     (let
